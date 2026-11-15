@@ -2,11 +2,11 @@
 
 ## Unreleased
 
+- Changed journal field validation to reject names journald would drop (#6)
 - Fixed lost final log entries when containers stop (#9)
 - Fixed missed log streams during Linux FIFO startup.
 - Fixed plugin crash and unbounded allocation on malformed HTTP requests (#4)
 - Fixed `SYSLOG_TIMESTAMP=1970-01-01` for entries without timestamps (#5)
-- Changed journal field validation to reject names journald would drop (#6)
 - Fixed unbounded memory growth in partial messages and stale consumers (#7)
 - Fixed malformed frames and transient accept errors causing log loss (#8)
 
