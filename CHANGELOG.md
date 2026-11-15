@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v1.1 - 2026-11-15
 
 - Changed journal field validation to reject names journald would drop (#6)
 - Fixed lost final log entries when containers stop (#9)
